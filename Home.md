@@ -1,0 +1,33 @@
+Welcome to the APKLab wiki!
+
+### Android RE & Smali guides
+
+https://www.pnfsoftware.com/jeb/manual/android/
+
+https://github.com/JesusFreke/smali/wiki
+
+https://www.pnfsoftware.com/jeb/dalvik-bytecode.html
+
+https://limbenjamin.com/articles/analysing-smali-code.html
+
+https://medium.com/skyrise/android-applications-security-part-1-2782d73771e0
+
+https://cryptax.medium.com/reversing-v-alert-covid-19-android-bankbot-8809c7389f13
+
+https://www.apriorit.com/dev-blog/654-reverse-pentesting-android-apps
+
+https://android.jlelse.eu/getting-inside-apk-files-21dbd01529d4
+
+https://github.com/OWASP/owasp-mstg/blob/master/Document/0x05c-Reverse-Engineering-and-Tampering.md
+
+https://github.com/OWASP/owasp-mstg/tree/master/Crackmes
+
+https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting/smali-changes
+
+https://ragingrock.com/AndroidAppRE/reversing_native_libs.html
+
+https://github.com/Col-E/Recaf/blob/master/PRIMER.md
+
+https://dexpatcher.github.io
+
+https://github.com/DexPatcher/dexpatcher-tool/blob/master/test/patch/src/main/java/test/Main.java
