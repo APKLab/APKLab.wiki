@@ -26,8 +26,6 @@ https://github.com/OWASP/owasp-mstg/tree/master/Crackmes
 
 https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting/smali-changes
 
-https://ragingrock.com/AndroidAppRE/reversing_native_libs.html
-
 https://github.com/Col-E/Recaf/blob/master/PRIMER.md
 
 https://dexpatcher.github.io
