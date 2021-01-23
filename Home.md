@@ -2,6 +2,8 @@ Welcome to the APKLab wiki!
 
 ### Android RE & Smali guides
 
+https://ragingrock.com/AndroidAppRE
+
 https://www.pnfsoftware.com/jeb/manual/android/
 
 https://github.com/JesusFreke/smali/wiki
