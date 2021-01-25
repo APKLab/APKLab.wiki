@@ -31,3 +31,5 @@ https://github.com/Col-E/Recaf/blob/master/PRIMER.md
 https://dexpatcher.github.io
 
 https://github.com/DexPatcher/dexpatcher-tool/blob/master/test/patch/src/main/java/test/Main.java
+
+https://github.com/AlexeySoshin/smali2java
