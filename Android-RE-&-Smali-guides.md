@@ -1,5 +1,9 @@
 https://ragingrock.com/AndroidAppRE
 
+https://braincoke.fr/blog/2021/03/android-reverse-engineering-for-beginners-decompiling-and-patching
+
+https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting/smali-changes
+
 https://www.pnfsoftware.com/jeb/manual/android/
 
 https://github.com/JesusFreke/smali/wiki
@@ -19,8 +23,6 @@ https://android.jlelse.eu/getting-inside-apk-files-21dbd01529d4
 https://github.com/OWASP/owasp-mstg/blob/master/Document/0x05c-Reverse-Engineering-and-Tampering.md
 
 https://github.com/OWASP/owasp-mstg/tree/master/Crackmes
-
-https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting/smali-changes
 
 https://github.com/Col-E/Recaf/blob/master/PRIMER.md
 
