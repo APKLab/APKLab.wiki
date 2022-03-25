@@ -4,6 +4,8 @@ https://braincoke.fr/blog/2021/03/android-reverse-engineering-for-beginners-deco
 
 https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting/smali-changes
 
+https://blog.quarkslab.com/smali-the-parseltongue-language.html
+
 https://www.pnfsoftware.com/jeb/manual/android/
 
 https://github.com/JesusFreke/smali/wiki
